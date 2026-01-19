@@ -1,0 +1,135 @@
+.file-uploader {
+  width: 100%;
+}
+
+.upload-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.upload-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.dropzone {
+  border: 2px dashed var(--border-color);
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  background-color: #fafafa;
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dropzone:hover {
+  border-color: var(--primary-color);
+  background-color: #f0f9ff;
+}
+
+.dropzone-active {
+  border-color: var(--primary-color);
+  background-color: #dbeafe;
+}
+
+.dropzone-success {
+  border-color: var(--secondary-color);
+  background-color: #d1fae5;
+}
+
+.dropzone-error {
+  border-color: var(--danger-color);
+  background-color: #fee2e2;
+}
+
+.dropzone-content {
+  width: 100%;
+}
+
+.icon {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.icon-success {
+  color: var(--secondary-color);
+}
+
+.icon-error {
+  color: var(--danger-color);
+}
+
+.icon-spin {
+  animation: spin 1s linear infinite;
+}
+
+.file-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.file-info {
+  color: var(--secondary-color);
+  font-size: 0.875rem;
+}
+
+.file-types {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+}
+
+.error-message {
+  color: var(--danger-color);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.retry-message {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.consolidate-section {
+  margin-top: 2rem;
+  text-align: center;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.btn-large {
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .dropzone {
+    padding: 1.5rem;
+    min-height: 150px;
+  }
+
+  .upload-title {
+    font-size: 1rem;
+  }
+}

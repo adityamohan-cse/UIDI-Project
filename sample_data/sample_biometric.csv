@@ -1,0 +1,52 @@
+date,state,district,pin_code,bio_age_5_17,bio_age_17_
+2024-01-15,Maharashtra,Mumbai,400001,125,230
+2024-01-15,Maharashtra,Mumbai,400002,98,180
+2024-01-15,Maharashtra,Mumbai,400003,156,245
+2024-01-15,Maharashtra,Pune,411001,89,167
+2024-01-15,Maharashtra,Pune,411002,112,198
+2024-01-15,Maharashtra,Pune,411003,78,145
+2024-01-15,Maharashtra,Nagpur,440001,67,123
+2024-01-15,Maharashtra,Nagpur,440002,89,156
+2024-01-15,Karnataka,Bangalore,560001,234,389
+2024-01-15,Karnataka,Bangalore,560002,198,312
+2024-01-15,Karnataka,Bangalore,560003,176,287
+2024-01-15,Karnataka,Bangalore,560004,145,234
+2024-01-15,Karnataka,Mysore,570001,87,145
+2024-01-15,Karnataka,Mysore,570002,92,167
+2024-01-15,Karnataka,Hubli,580001,76,134
+2024-01-15,Karnataka,Hubli,580002,84,156
+2024-01-15,Tamil Nadu,Chennai,600001,198,345
+2024-01-15,Tamil Nadu,Chennai,600002,167,289
+2024-01-15,Tamil Nadu,Chennai,600003,189,312
+2024-01-15,Tamil Nadu,Coimbatore,641001,123,201
+2024-01-15,Tamil Nadu,Coimbatore,641002,134,223
+2024-01-15,Tamil Nadu,Madurai,625001,98,178
+2024-01-15,Tamil Nadu,Madurai,625002,87,156
+2024-01-15,Delhi,New Delhi,110001,289,456
+2024-01-15,Delhi,New Delhi,110002,234,378
+2024-01-15,Delhi,New Delhi,110003,267,412
+2024-01-15,Delhi,South Delhi,110021,178,298
+2024-01-15,Delhi,South Delhi,110022,156,267
+2024-01-15,Gujarat,Ahmedabad,380001,167,289
+2024-01-15,Gujarat,Ahmedabad,380002,145,256
+2024-01-15,Gujarat,Surat,395001,134,234
+2024-01-15,Gujarat,Surat,395002,123,212
+2024-01-15,Gujarat,Vadodara,390001,98,178
+2024-01-15,Rajasthan,Jaipur,302001,156,267
+2024-01-15,Rajasthan,Jaipur,302002,134,234
+2024-01-15,Rajasthan,Jodhpur,342001,89,156
+2024-01-15,Rajasthan,Udaipur,313001,76,134
+2024-01-15,West Bengal,Kolkata,700001,234,389
+2024-01-15,West Bengal,Kolkata,700002,198,334
+2024-01-15,West Bengal,Howrah,711101,145,256
+2024-01-16,Maharashtra,Mumbai,400001,132,241
+2024-01-16,Maharashtra,Mumbai,400002,104,192
+2024-01-16,Maharashtra,Pune,411001,94,178
+2024-01-16,Karnataka,Bangalore,560001,245,401
+2024-01-16,Karnataka,Bangalore,560002,207,329
+2024-01-16,Tamil Nadu,Chennai,600001,206,358
+2024-01-16,Delhi,New Delhi,110001,298,471
+2024-01-16,Gujarat,Ahmedabad,380001,174,298
+2024-01-17,Maharashtra,Mumbai,400001,128,235
+2024-01-17,Karnataka,Bangalore,560001,239,395
+2024-01-17,Tamil Nadu,Chennai,600001,202,351
